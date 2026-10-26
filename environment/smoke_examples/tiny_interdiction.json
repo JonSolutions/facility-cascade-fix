@@ -1,0 +1,9 @@
+{
+  "facilities": [{"facility_id": 0, "capacity": 1}, {"facility_id": 1, "capacity": 1}, {"facility_id": 2, "capacity": 1}],
+  "clients": [
+    {"client_id": 0, "weight": 1, "priority": 40, "home_facility": 0, "preference_list": [1, 2]},
+    {"client_id": 1, "weight": 1, "priority": 25, "home_facility": 1, "preference_list": [2, 0]},
+    {"client_id": 2, "weight": 1, "priority": 5,  "home_facility": 2, "preference_list": [0, 1]}
+  ],
+  "interdicted_facilities": [0]
+}
